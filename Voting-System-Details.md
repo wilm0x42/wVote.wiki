@@ -10,7 +10,7 @@ To determine the winner(s) of a competition, an admin runs the command `vote!get
 # How scores are determined
 First, each submitted vote (a set of rankings, one for each voting category on each entry, all from one user), is normalized within the user's range of voting expression: essentially, this means that if the lowest score a voter gave to any entry was 2 stars, then all his votes will be "stretched," so that the lowest score given is evaluated as 1 star, and the highest score given is evaluated as 5 stars.
 
-https://user-images.githubusercontent.com/26749441/113521661-e7060180-9568-11eb-89d4-53f173212fa9.png
+![](https://user-images.githubusercontent.com/26749441/113521661-e7060180-9568-11eb-89d4-53f173212fa9.png)
 
 This means that a voter that only gives 1-and-2-star ratings has just as much voting power as a voter that only gives 4-and-5-star ratings.
 
