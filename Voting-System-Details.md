@@ -23,5 +23,8 @@ Once votes are normalized, we combine each category yield the total score: they 
 # How rankings are determined
 Using the scores we just calculated, we then rank each entrant using Bloc STAR Voting, as described here: https://electowiki.org/wiki/Bloc_voting
 
+# Voting For Yourself
+Voting for yourself is always a bit awkward, so to make things as ethically simple as possible, and _also_ to encourage voting, if you have an entry submitted in a week for which you are voting, then your vote will automatically set all your self-votes to 5 stars. You have no say in the matter, deal with it >:)
+
 # vote!myresults
 The statistics presented to an entrant by the DM-only command `vote!myresults` do not normalize votes, since the aim of that command is not to describe voters' opinion of an entry relative to others, but to describe voters' absolute opinion of an entry, on its own.
