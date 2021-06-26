@@ -1,4 +1,4 @@
-Bot Configuration
+botconf.json
 =================
 
 `botconf.json` stores the configuration data for 8bot. It supports the following fields:
