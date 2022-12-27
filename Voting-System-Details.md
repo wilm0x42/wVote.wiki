@@ -1,5 +1,5 @@
 # In a nutshell...
-To determine the winner(s) of a competition, an admin runs the command `vote!getentryplacements` (which only works in DMs), yielding a list that looks something like this:
+To determine the winner(s) of a competition, an admin runs the command `vote!results` (which only works in DMs), yielding a list that looks something like this:
 ```
 3 - wilm0x42 - This CAN'T Go Wrong (4.000000)
 2 - Jesse - For Testing Purposes Only in A Minor (4.194444)
