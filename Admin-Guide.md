@@ -11,4 +11,4 @@ Then, once it's posting time...
 - Set whether voting on the current week, and submissions for the next week, are open/closed based on how you are running your competition
 - Also based on how you are running your competition, you may want to use vote!postentries in your dedicated postentries channel or in DMs to show Discord users the amazing musics!
 
-Finally, when you decide to close voting and announce the winners, use vote!getentryplacements in DMs to see a ranked list of all entries.
+Finally, when you decide to close voting and announce the winners, use vote!results in DMs to see a ranked list of all entries.
